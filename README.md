@@ -1,4 +1,4 @@
-# Hostel Hub - This is for the github repo Hostel-Management-System, think of it like a UI revision for Hostel-Management-System, for the hostel incharge and admin portals
+# Hostel Hub - This is for the github repo Hostel-Management-System, think of it like a UI revision for Hostel-Management-System, for the warden, student, head warden, all staff dashboards
 
 **A complete UI redesign of my Hostel Management System.**
 
