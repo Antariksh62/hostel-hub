@@ -1,4 +1,4 @@
-# Hostel Hub
+# Hostel Hub - This is for the github repo Hostel-Management-System, think of it like a UI revision for Hostel-Management-System
 
 **A complete UI redesign of my Hostel Management System.**
 
